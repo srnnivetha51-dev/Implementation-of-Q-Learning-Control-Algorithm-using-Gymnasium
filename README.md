@@ -265,7 +265,7 @@ env.close()
 
 ## Output
 
-```
+
 Final Q-table:
 
 <img width="142" height="338" alt="Screenshot 2026-11-27 083618" src="https://github.com/user-attachments/assets/88816d38-4cf6-46e6-92a9-bff44e3d775e" />
@@ -289,18 +289,16 @@ Learned Policy:
 
 Average reward over last 1000 episodes: 
 
-
-## Result
 <img width="389" height="235" alt="Screenshot 2026-11-27 083306" src="https://github.com/user-attachments/assets/51b55428-cc66-463a-8658-1b29cf396478" />
 
-```
+## Result
+
+
 The Q-Learning control algorithm was successfully implemented using the Gymnasium CliffWalking-v1 environment. The agent learned action values through repeated interactions and developed a policy to reach the goal while avoiding the cliff.
 
 
 
-```
 
----
 
 ## Inference
 
